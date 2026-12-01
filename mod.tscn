@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b851u0pqnprjd"]
+
+[ext_resource type="Script" uid="uid://qx5krpuhrluc" path="res://mods/better_tile_face/mod.gd" id="1_buy0m"]
+
+[node name="Mod" type="Node" unique_id=1567430136]
+script = ExtResource("1_buy0m")
