@@ -225,7 +225,7 @@ func _draw():
 			drawing_lines.append(get_face_line(face_text_line, face_text))
 			if face_info.get_faces()[0] == "/" and face_text.contains("/"):
 				slashThing = face_text
-			if face_text != face_info.get_faces()[0] and not (face_text.contains("$") or face_text.contains("¥") or face_text.contains("€") or face_text.contains("£") or face_text.contains("/") or face_text.contains(".") or face_text == face_text.to_pascal_case()):
+			if face_text != face_info.get_faces()[0] and face_text[0] != face_info.get_faces()[0] and not (face_text.contains("$") or face_text.contains("¥") or face_text.contains("€") or face_text.contains("£") or face_text.contains("/") or  ( (face_text.contains(".") or face_text.contains("!")) and not (face_info.get_faces()[0].contains("*") or face_info.get_faces()[0].contains("1") or face_info.get_faces()[0].contains("2") or face_info.get_faces()[0].contains("3") or face_info.get_faces()[0].contains("4") or face_info.get_faces()[0].contains("5") or face_info.get_faces()[0].contains("0") or face_info.get_faces()[0].contains("6") or face_info.get_faces()[0].contains("7") or face_info.get_faces()[0].contains("8") or face_info.get_faces()[0].contains("9")) )or (face_text == face_info.get_faces()[0].to_pascal_case())):
 				if dice_pips in DICE_PIP_POSITIONS:
 					og_face_text_line.clear()
 					var dice = 0
